@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    margin: 1rem;
+    color: darkblue;
+    background-color: aliceblue;
+    border: solid 2px cornflowerblue;
+}
+
+img {
+    margin: 2rem;
+}
